@@ -1,0 +1,181 @@
+O*NET-SOC Code,Element ID,Element Name,Scale ID,Scale Name,Category,Data Value,Date,Domain Source,Category Description
+15-1211.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1.0,0.0,08/2023,Incumbent,Less than a High School Diploma
+15-1211.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2.0,0.77,08/2023,Incumbent,High School Diploma or the equivalent (such as a GED)
+15-1211.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3.0,0.54,08/2023,Incumbent,Post-Secondary Certificate
+15-1211.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4.0,4.62,08/2023,Incumbent,Some College Courses
+15-1211.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5.0,50.71,08/2023,Incumbent,Associate's Degree or other 2-year degree
+15-1211.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6.0,41.93,08/2023,Incumbent,Bachelor's Degree
+15-1211.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7.0,0.0,08/2023,Incumbent,Post-Baccalaureate Certificate
+15-1211.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8.0,1.42,08/2023,Incumbent,Master's Degree
+15-1211.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9.0,0.0,08/2023,Incumbent,Post-Master's Certificate
+15-1211.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10.0,0.0,08/2023,Incumbent,"First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession."
+15-1211.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11.0,0.0,08/2023,Incumbent,Doctoral Degree
+15-1211.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12.0,0.0,08/2023,Incumbent,Post-Doctoral Training
+15-1212.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1.0,0.0,08/2018,Incumbent,Less than a High School Diploma
+15-1212.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2.0,0.0,08/2018,Incumbent,High School Diploma or the equivalent (such as a GED)
+15-1212.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3.0,7.16,08/2018,Incumbent,Post-Secondary Certificate
+15-1212.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4.0,2.01,08/2018,Incumbent,Some College Courses
+15-1212.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5.0,12.87,08/2018,Incumbent,Associate's Degree or other 2-year degree
+15-1212.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6.0,52.64,08/2018,Incumbent,Bachelor's Degree
+15-1212.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7.0,22.52,08/2018,Incumbent,Post-Baccalaureate Certificate
+15-1212.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8.0,2.8,08/2018,Incumbent,Master's Degree
+15-1212.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9.0,0.0,08/2018,Incumbent,Post-Master's Certificate
+15-1212.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10.0,0.0,08/2018,Incumbent,"First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession."
+15-1212.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11.0,0.0,08/2018,Incumbent,Doctoral Degree
+15-1212.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12.0,0.0,08/2018,Incumbent,Post-Doctoral Training
+15-1221.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1.0,0.0,08/2019,Incumbent,Less than a High School Diploma
+15-1221.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2.0,0.0,08/2019,Incumbent,High School Diploma or the equivalent (such as a GED)
+15-1221.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3.0,0.0,08/2019,Incumbent,Post-Secondary Certificate
+15-1221.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4.0,8.35,08/2019,Incumbent,Some College Courses
+15-1221.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5.0,0.0,08/2019,Incumbent,Associate's Degree or other 2-year degree
+15-1221.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6.0,36.22,08/2019,Incumbent,Bachelor's Degree
+15-1221.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7.0,0.0,08/2019,Incumbent,Post-Baccalaureate Certificate
+15-1221.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8.0,19.93,08/2019,Incumbent,Master's Degree
+15-1221.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9.0,0.0,08/2019,Incumbent,Post-Master's Certificate
+15-1221.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10.0,2.58,08/2019,Incumbent,"First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession."
+15-1221.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11.0,28.42,08/2019,Incumbent,Doctoral Degree
+15-1221.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12.0,4.5,08/2019,Incumbent,Post-Doctoral Training
+15-1232.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1.0,0.0,08/2023,Incumbent,Less than a High School Diploma
+15-1232.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2.0,0.32,08/2023,Incumbent,High School Diploma or the equivalent (such as a GED)
+15-1232.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3.0,32.33,08/2023,Incumbent,Post-Secondary Certificate
+15-1232.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4.0,1.92,08/2023,Incumbent,Some College Courses
+15-1232.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5.0,13.74,08/2023,Incumbent,Associate's Degree or other 2-year degree
+15-1232.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6.0,47.32,08/2023,Incumbent,Bachelor's Degree
+15-1232.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7.0,0.0,08/2023,Incumbent,Post-Baccalaureate Certificate
+15-1232.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8.0,0.32,08/2023,Incumbent,Master's Degree
+15-1232.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9.0,0.0,08/2023,Incumbent,Post-Master's Certificate
+15-1232.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10.0,4.05,08/2023,Incumbent,"First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession."
+15-1232.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11.0,0.0,08/2023,Incumbent,Doctoral Degree
+15-1232.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12.0,0.0,08/2023,Incumbent,Post-Doctoral Training
+15-1241.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1.0,5.0,08/2024,Occupational Expert,Less than a High School Diploma
+15-1241.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2.0,0.0,08/2024,Occupational Expert,High School Diploma or the equivalent (such as a GED)
+15-1241.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3.0,15.0,08/2024,Occupational Expert,Post-Secondary Certificate
+15-1241.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4.0,0.0,08/2024,Occupational Expert,Some College Courses
+15-1241.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5.0,15.0,08/2024,Occupational Expert,Associate's Degree or other 2-year degree
+15-1241.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6.0,55.0,08/2024,Occupational Expert,Bachelor's Degree
+15-1241.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7.0,5.0,08/2024,Occupational Expert,Post-Baccalaureate Certificate
+15-1241.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8.0,5.0,08/2024,Occupational Expert,Master's Degree
+15-1241.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9.0,0.0,08/2024,Occupational Expert,Post-Master's Certificate
+15-1241.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10.0,0.0,08/2024,Occupational Expert,"First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession."
+15-1241.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11.0,0.0,08/2024,Occupational Expert,Doctoral Degree
+15-1241.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12.0,0.0,08/2024,Occupational Expert,Post-Doctoral Training
+15-1242.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1.0,0.0,08/2023,Incumbent,Less than a High School Diploma
+15-1242.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2.0,0.0,08/2023,Incumbent,High School Diploma or the equivalent (such as a GED)
+15-1242.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3.0,0.15,08/2023,Incumbent,Post-Secondary Certificate
+15-1242.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4.0,2.21,08/2023,Incumbent,Some College Courses
+15-1242.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5.0,3.46,08/2023,Incumbent,Associate's Degree or other 2-year degree
+15-1242.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6.0,88.98,08/2023,Incumbent,Bachelor's Degree
+15-1242.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7.0,3.91,08/2023,Incumbent,Post-Baccalaureate Certificate
+15-1242.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8.0,1.29,08/2023,Incumbent,Master's Degree
+15-1242.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9.0,0.0,08/2023,Incumbent,Post-Master's Certificate
+15-1242.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10.0,0.0,08/2023,Incumbent,"First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession."
+15-1242.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11.0,0.0,08/2023,Incumbent,Doctoral Degree
+15-1242.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12.0,0.0,08/2023,Incumbent,Post-Doctoral Training
+15-1243.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1.0,0.0,08/2023,Occupational Expert,Less than a High School Diploma
+15-1243.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2.0,0.0,08/2023,Occupational Expert,High School Diploma or the equivalent (such as a GED)
+15-1243.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3.0,4.76,08/2023,Occupational Expert,Post-Secondary Certificate
+15-1243.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4.0,0.0,08/2023,Occupational Expert,Some College Courses
+15-1243.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5.0,0.0,08/2023,Occupational Expert,Associate's Degree or other 2-year degree
+15-1243.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6.0,76.19,08/2023,Occupational Expert,Bachelor's Degree
+15-1243.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7.0,4.76,08/2023,Occupational Expert,Post-Baccalaureate Certificate
+15-1243.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8.0,14.29,08/2023,Occupational Expert,Master's Degree
+15-1243.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9.0,0.0,08/2023,Occupational Expert,Post-Master's Certificate
+15-1243.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10.0,0.0,08/2023,Occupational Expert,"First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession."
+15-1243.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11.0,0.0,08/2023,Occupational Expert,Doctoral Degree
+15-1243.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12.0,0.0,08/2023,Occupational Expert,Post-Doctoral Training
+15-1244.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),1.0,0.0,08/2026,Occupational Expert,Less than a High School Diploma
+15-1244.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),2.0,13.33,08/2026,Occupational Expert,High School Diploma or the equivalent (such as a GED)
+15-1244.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),3.0,20.0,08/2026,Occupational Expert,Post-Secondary Certificate
+15-1244.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),4.0,6.67,08/2026,Occupational Expert,Some College Courses
+15-1244.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),5.0,30.0,08/2026,Occupational Expert,Associate's Degree or other 2-year degree
+15-1244.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),6.0,26.67,08/2026,Occupational Expert,Bachelor's Degree
+15-1244.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),7.0,3.33,08/2026,Occupational Expert,Post-Baccalaureate Certificate
+15-1244.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),8.0,0.0,08/2026,Occupational Expert,Master's Degree
+15-1244.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),9.0,0.0,08/2026,Occupational Expert,Post-Master's Certificate
+15-1244.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),10.0,0.0,08/2026,Occupational Expert,Doctor's Degree - Professional Practice (such as a J.D. for Law or an M.D. for Medicine)
+15-1244.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),11.0,0.0,08/2026,Occupational Expert,Doctor's Degree - Research/Scholarship (such as a Ph.D.)
+15-1244.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),12.0,0.0,08/2026,Occupational Expert,Post-Doctoral Training
+15-1252.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1.0,0.0,08/2025,Incumbent,Less than a High School Diploma
+15-1252.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2.0,3.13,08/2025,Incumbent,High School Diploma or the equivalent (such as a GED)
+15-1252.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3.0,1.67,08/2025,Incumbent,Post-Secondary Certificate
+15-1252.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4.0,0.0,08/2025,Incumbent,Some College Courses
+15-1252.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5.0,5.07,08/2025,Incumbent,Associate's Degree or other 2-year degree
+15-1252.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6.0,84.8,08/2025,Incumbent,Bachelor's Degree
+15-1252.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7.0,0.81,08/2025,Incumbent,Post-Baccalaureate Certificate
+15-1252.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8.0,4.52,08/2025,Incumbent,Master's Degree
+15-1252.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9.0,0.0,08/2025,Incumbent,Post-Master's Certificate
+15-1252.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10.0,0.0,08/2025,Incumbent,"First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession."
+15-1252.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11.0,0.0,08/2025,Incumbent,Doctoral Degree
+15-1252.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12.0,0.0,08/2025,Incumbent,Post-Doctoral Training
+15-1253.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1.0,0.0,08/2022,Occupational Expert,Less than a High School Diploma
+15-1253.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2.0,2.94,08/2022,Occupational Expert,High School Diploma or the equivalent (such as a GED)
+15-1253.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3.0,8.82,08/2022,Occupational Expert,Post-Secondary Certificate
+15-1253.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4.0,8.82,08/2022,Occupational Expert,Some College Courses
+15-1253.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5.0,26.47,08/2022,Occupational Expert,Associate's Degree or other 2-year degree
+15-1253.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6.0,50.0,08/2022,Occupational Expert,Bachelor's Degree
+15-1253.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7.0,0.0,08/2022,Occupational Expert,Post-Baccalaureate Certificate
+15-1253.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8.0,2.94,08/2022,Occupational Expert,Master's Degree
+15-1253.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9.0,0.0,08/2022,Occupational Expert,Post-Master's Certificate
+15-1253.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10.0,0.0,08/2022,Occupational Expert,"First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession."
+15-1253.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11.0,0.0,08/2022,Occupational Expert,Doctoral Degree
+15-1253.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12.0,0.0,08/2022,Occupational Expert,Post-Doctoral Training
+15-1254.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1.0,4.17,07/2017,Occupational Expert,Less than a High School Diploma
+15-1254.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2.0,8.33,07/2017,Occupational Expert,High School Diploma or the equivalent (such as a GED)
+15-1254.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3.0,16.67,07/2017,Occupational Expert,Post-Secondary Certificate
+15-1254.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4.0,4.17,07/2017,Occupational Expert,Some College Courses
+15-1254.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5.0,16.67,07/2017,Occupational Expert,Associate's Degree or other 2-year degree
+15-1254.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6.0,45.83,07/2017,Occupational Expert,Bachelor's Degree
+15-1254.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7.0,4.17,07/2017,Occupational Expert,Post-Baccalaureate Certificate
+15-1254.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8.0,0.0,07/2017,Occupational Expert,Master's Degree
+15-1254.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9.0,0.0,07/2017,Occupational Expert,Post-Master's Certificate
+15-1254.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10.0,0.0,07/2017,Occupational Expert,"First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession."
+15-1254.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11.0,0.0,07/2017,Occupational Expert,Doctoral Degree
+15-1254.00,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12.0,0.0,07/2017,Occupational Expert,Post-Doctoral Training
+15-1255.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),1.0,0.0,08/2026,Incumbent,Less than a High School Diploma
+15-1255.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),2.0,0.0,08/2026,Incumbent,High School Diploma or the equivalent (such as a GED)
+15-1255.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),3.0,0.0,08/2026,Incumbent,Post-Secondary Certificate
+15-1255.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),4.0,0.0,08/2026,Incumbent,Some College Courses
+15-1255.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),5.0,15.86,08/2026,Incumbent,Associate's Degree or other 2-year degree
+15-1255.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),6.0,52.42,08/2026,Incumbent,Bachelor's Degree
+15-1255.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),7.0,29.58,08/2026,Incumbent,Post-Baccalaureate Certificate
+15-1255.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),8.0,2.14,08/2026,Incumbent,Master's Degree
+15-1255.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),9.0,0.0,08/2026,Incumbent,Post-Master's Certificate
+15-1255.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),10.0,0.0,08/2026,Incumbent,Doctor's Degree - Professional Practice (such as a J.D. for Law or an M.D. for Medicine)
+15-1255.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),11.0,0.0,08/2026,Incumbent,Doctor's Degree - Research/Scholarship (such as a Ph.D.)
+15-1255.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),12.0,0.0,08/2026,Incumbent,Post-Doctoral Training
+15-1299.04,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),1.0,0.0,08/2026,Occupational Expert,Less than a High School Diploma
+15-1299.04,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),2.0,15.0,08/2026,Occupational Expert,High School Diploma or the equivalent (such as a GED)
+15-1299.04,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),3.0,20.0,08/2026,Occupational Expert,Post-Secondary Certificate
+15-1299.04,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),4.0,10.0,08/2026,Occupational Expert,Some College Courses
+15-1299.04,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),5.0,10.0,08/2026,Occupational Expert,Associate's Degree or other 2-year degree
+15-1299.04,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),6.0,40.0,08/2026,Occupational Expert,Bachelor's Degree
+15-1299.04,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),7.0,0.0,08/2026,Occupational Expert,Post-Baccalaureate Certificate
+15-1299.04,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),8.0,5.0,08/2026,Occupational Expert,Master's Degree
+15-1299.04,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),9.0,0.0,08/2026,Occupational Expert,Post-Master's Certificate
+15-1299.04,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),10.0,0.0,08/2026,Occupational Expert,Doctor's Degree - Professional Practice (such as a J.D. for Law or an M.D. for Medicine)
+15-1299.04,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),11.0,0.0,08/2026,Occupational Expert,Doctor's Degree - Research/Scholarship (such as a Ph.D.)
+15-1299.04,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),12.0,0.0,08/2026,Occupational Expert,Post-Doctoral Training
+15-1299.08,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),1.0,0.0,08/2024,Occupational Expert,Less than a High School Diploma
+15-1299.08,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),2.0,0.0,08/2024,Occupational Expert,High School Diploma or the equivalent (such as a GED)
+15-1299.08,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),3.0,40.91,08/2024,Occupational Expert,Post-Secondary Certificate
+15-1299.08,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),4.0,4.55,08/2024,Occupational Expert,Some College Courses
+15-1299.08,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),5.0,27.27,08/2024,Occupational Expert,Associate's Degree or other 2-year degree
+15-1299.08,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),6.0,22.73,08/2024,Occupational Expert,Bachelor's Degree
+15-1299.08,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),7.0,0.0,08/2024,Occupational Expert,Post-Baccalaureate Certificate
+15-1299.08,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),8.0,4.55,08/2024,Occupational Expert,Master's Degree
+15-1299.08,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),9.0,0.0,08/2024,Occupational Expert,Post-Master's Certificate
+15-1299.08,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),10.0,0.0,08/2024,Occupational Expert,"First Professional Degree - awarded for completion of a program that: requires at least 2 years of college work before entrance into the program, includes a total of at least 6 academic years of work to complete, and provides all remaining academic requirements to begin practice in a profession."
+15-1299.08,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),11.0,0.0,08/2024,Occupational Expert,Doctoral Degree
+15-1299.08,2.D.1,Required Level of Education,RL,Required Level Of Education (Categories 1-12),12.0,0.0,08/2024,Occupational Expert,Post-Doctoral Training
+15-2051.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),1.0,0.0,08/2026,Occupational Expert,Less than a High School Diploma
+15-2051.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),2.0,0.0,08/2026,Occupational Expert,High School Diploma or the equivalent (such as a GED)
+15-2051.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),3.0,0.0,08/2026,Occupational Expert,Post-Secondary Certificate
+15-2051.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),4.0,0.0,08/2026,Occupational Expert,Some College Courses
+15-2051.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),5.0,4.0,08/2026,Occupational Expert,Associate's Degree or other 2-year degree
+15-2051.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),6.0,48.0,08/2026,Occupational Expert,Bachelor's Degree
+15-2051.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),7.0,0.0,08/2026,Occupational Expert,Post-Baccalaureate Certificate
+15-2051.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),8.0,44.0,08/2026,Occupational Expert,Master's Degree
+15-2051.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),9.0,0.0,08/2026,Occupational Expert,Post-Master's Certificate
+15-2051.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),10.0,0.0,08/2026,Occupational Expert,Doctor's Degree - Professional Practice (such as a J.D. for Law or an M.D. for Medicine)
+15-2051.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),11.0,4.0,08/2026,Occupational Expert,Doctor's Degree - Research/Scholarship (such as a Ph.D.)
+15-2051.00,2.D.1,Required Level of Education,RQ,Required Level Of Education (Categories 1-12),12.0,0.0,08/2026,Occupational Expert,Post-Doctoral Training
